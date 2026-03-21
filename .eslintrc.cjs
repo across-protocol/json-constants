@@ -5,6 +5,11 @@ module.exports = {
     mocha: true,
     node: true,
   },
+  settings: {
+    node: {
+      version: ">=22.0.0",
+    },
+  },
   plugins: ["@typescript-eslint"],
   extends: ["standard", "plugin:prettier/recommended", "plugin:node/recommended"],
   parser: "@typescript-eslint/parser",

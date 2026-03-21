@@ -37,9 +37,9 @@ console.log(usdc.addresses[1])
 Canonical TypeScript surface:
 
 ```ts
-import { CANONICAL_CONSTANTS_V1 } from "@across-protocol/constants/canonical"
+import { CONSTANTS_V1 } from "@across-protocol/constants/canonical"
 
-const mainnet = CANONICAL_CONSTANTS_V1.networks.find((network) => network.chainId === 1)
+const mainnet = CONSTANTS_V1.networks.find((network) => network.chainId === 1)
 console.log(mainnet?.name)
 ```
 
@@ -69,15 +69,29 @@ yarn verify:legacy-equivalence
 
 ## Updating Constants
 
+Most updates only require editing `data/constants.v1.json`.
+
+Edit `schema/constants.v1.schema.json` only when the shape changes, for example:
+
+- adding a new field
+- changing a field type
+- adding a new enum value
+- making a required field optional, or the reverse
+
+Typical update flow:
+
 1. Edit `data/constants.v1.json`.
-2. Keep it aligned with `schema/constants.v1.schema.json`.
+2. If the data shape changed, update `schema/constants.v1.schema.json`.
 3. Run `yarn build`.
 4. Run `yarn verify:legacy-equivalence`.
+
+Do not edit generated files in `src/generated/`, `src/networks.ts`, or `src/tokens.ts` by hand.
 
 ## Validation And Generation
 
 - Canonical JSON is validated with `ajv`.
 - Canonical TypeScript types are generated from JSON Schema with `json-schema-to-typescript`.
+- The canonical TypeScript runtime module is generated from `data/constants.v1.json`.
 - Legacy TypeScript exports are generated from canonical JSON by `scripts/generate-legacy.mjs`.
 
 ## Publishing

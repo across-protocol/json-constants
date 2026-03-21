@@ -1,13 +1,11 @@
-/* eslint-disable node/no-unsupported-features/node-builtins */
-
 import { readFileSync } from "node:fs";
 
-import Ajv2020 from "ajv/dist/2020.js";
+import Ajv from "ajv";
 
 const schema = JSON.parse(readFileSync(new URL("../schema/constants.v1.schema.json", import.meta.url), "utf8"));
 const data = JSON.parse(readFileSync(new URL("../data/constants.v1.json", import.meta.url), "utf8"));
 
-const ajv = new Ajv2020({
+const ajv = new Ajv({
   allErrors: true,
   strict: true,
 });

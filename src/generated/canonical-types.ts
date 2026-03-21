@@ -10,7 +10,7 @@ export type ChainFamily = "none" | "op_stack" | "orbit" | "zk_stack" | "svm";
 export type NullableInteger = number | null;
 export type NetworkGroup = "production" | "test";
 
-export interface AcrossCanonicalConstantsSchema {
+export interface ConstantsV1 {
   schemaVersion: 1;
   chains: Chain[];
   networks: Network[];

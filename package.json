@@ -9,6 +9,9 @@
   "author": "hello@umaproject.org",
   "license": "AGPL-3.0-only",
   "private": false,
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",
     "access": "public"
@@ -27,15 +30,15 @@
     "prepare": "yarn build",
     "build": "yarn run clean && yarn run validate:canonical && yarn run generate && yarn run build:cjs && yarn run build:esm && yarn run build:types && yarn run format:generated",
     "validate:canonical": "node scripts/validate-canonical.mjs",
-    "generate": "yarn run generate:canonical-types && yarn run sync:canonical-json && yarn run generate:legacy",
+    "generate": "yarn run generate:canonical-types && yarn run generate:canonical-module && yarn run generate:legacy",
     "generate:canonical-types": "json2ts -i schema/constants.v1.schema.json -o src/generated/canonical-types.ts --unknownAny=false",
-    "sync:canonical-json": "node scripts/sync-canonical-json.mjs",
+    "generate:canonical-module": "node scripts/generate-canonical-module.mjs",
     "generate:legacy": "node scripts/generate-legacy.mjs",
     "build:cjs": "tsc --project tsconfig.json --module commonjs --outDir ./dist/cjs --removeComments --verbatimModuleSyntax false && echo > ./dist/cjs/package.json '{\"type\":\"commonjs\"}'",
     "build:esm": "tsc --project tsconfig.json --module es2015 --outDir ./dist/esm && echo > ./dist/esm/package.json '{\"type\":\"module\",\"sideEffects\":false}'",
     "build:types": "tsc --project tsconfig.json --module esnext --declarationDir ./dist/types --emitDeclarationOnly --declaration --declarationMap",
     "verify:legacy-equivalence": "node scripts/verify-legacy-equivalence.mjs",
-    "format:generated": "prettier --write data/constants.v1.json src/generated/canonical-types.ts src/generated/constants.v1.json src/networks.ts src/tokens.ts",
+    "format:generated": "prettier --write data/constants.v1.json src/generated/canonical-types.ts src/generated/constants.v1.ts src/networks.ts src/tokens.ts",
     "clean": "rm -rf ./dist ./src/generated ./src/networks.ts ./src/tokens.ts"
   },
   "devDependencies": {

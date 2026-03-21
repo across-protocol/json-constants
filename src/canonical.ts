@@ -1,27 +1,27 @@
-import canonicalConstantsV1 from "./generated/constants.v1.json";
+import constantsV1 from "./generated/constants.v1.js";
 
 import type {
-  AcrossCanonicalConstantsSchema as CanonicalConstantsV1,
-  Chain as CanonicalChain,
-  ChainFamily as CanonicalChainFamily,
-  ChainGroup as CanonicalChainGroup,
-  Network as CanonicalNetwork,
-  NetworkGroup as CanonicalNetworkGroup,
-  Token as CanonicalToken,
-  TokenAddress as CanonicalTokenAddress,
-  TokenEquivalence as CanonicalTokenEquivalence,
+  Chain,
+  ChainFamily,
+  ChainGroup,
+  ConstantsV1,
+  Network,
+  NetworkGroup,
+  Token,
+  TokenAddress,
+  TokenEquivalence,
 } from "./generated/canonical-types";
 
 export type {
-  CanonicalChain,
-  CanonicalChainFamily,
-  CanonicalChainGroup,
-  CanonicalConstantsV1,
-  CanonicalNetwork,
-  CanonicalNetworkGroup,
-  CanonicalToken,
-  CanonicalTokenAddress,
-  CanonicalTokenEquivalence,
+  Chain,
+  ChainFamily,
+  ChainGroup,
+  ConstantsV1,
+  Network,
+  NetworkGroup,
+  Token,
+  TokenAddress,
+  TokenEquivalence,
 };
 
-export const CANONICAL_CONSTANTS_V1 = canonicalConstantsV1 as CanonicalConstantsV1;
+export const CONSTANTS_V1 = constantsV1 as ConstantsV1;

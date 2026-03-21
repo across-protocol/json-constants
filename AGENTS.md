@@ -21,10 +21,11 @@ Update this `AGENTS.md` when the source-of-truth files, generation flow, or publ
 - Legacy package entry point: `src/index.ts`
 - Canonical TS wrapper: `src/canonical.ts`
 - Generated canonical TS types: `src/generated/canonical-types.ts`
-- Generated canonical JSON copy for TS import: `src/generated/constants.v1.json`
+- Generated canonical TS runtime module: `src/generated/constants.v1.ts`
 - Generated legacy networks: `src/networks.ts`
 - Generated legacy tokens: `src/tokens.ts`
 - Validation script: `scripts/validate-canonical.mjs`
+- Canonical runtime generator: `scripts/generate-canonical-module.mjs`
 - Legacy generator: `scripts/generate-legacy.mjs`
 - Upstream equivalence check: `scripts/verify-legacy-equivalence.mjs`
 - Build output: `dist/`
@@ -38,13 +39,13 @@ Update this `AGENTS.md` when the source-of-truth files, generation flow, or publ
 | `data/constants.v1.json`                | Canonical source of truth                    | Chains, networks, tokens, token equivalence mappings      |
 | `schema/constants.v1.schema.json`       | Canonical JSON Schema                        | Structural contract for canonical data                    |
 | `src/index.ts`                          | Barrel re-export                             | Re-exports legacy `networks` and `tokens`                 |
-| `src/canonical.ts`                      | Canonical TypeScript wrapper                 | `CANONICAL_CONSTANTS_V1` and canonical TS type exports    |
+| `src/canonical.ts`                      | Canonical TypeScript wrapper                 | `CONSTANTS_V1` and canonical TS type exports              |
 | `src/generated/canonical-types.ts`      | Generated canonical TS types                 | Schema-derived canonical interfaces and unions            |
-| `src/generated/constants.v1.json`       | Generated canonical JSON copy                | Runtime JSON imported by `src/canonical.ts`               |
+| `src/generated/constants.v1.ts`         | Generated canonical TS runtime module        | Runtime value backing `src/canonical.ts`                  |
 | `src/networks.ts`                       | Generated legacy chain/network definitions   | Legacy chain IDs, enum, network maps                      |
 | `src/tokens.ts`                         | Generated legacy token definitions           | Legacy token metadata map and token equivalence remapping |
 | `scripts/validate-canonical.mjs`        | Canonical validation                         | AJV schema validation plus semantic invariants            |
-| `scripts/sync-canonical-json.mjs`       | Canonical JSON sync                          | Copies canonical JSON into `src/generated/`               |
+| `scripts/generate-canonical-module.mjs` | Canonical JSON -> TS runtime generator       | Regenerates `src/generated/constants.v1.ts`               |
 | `scripts/generate-legacy.mjs`           | Canonical -> legacy TS generator             | Regenerates `src/networks.ts` and `src/tokens.ts`         |
 | `scripts/verify-legacy-equivalence.mjs` | Local vs upstream legacy compatibility check | Verifies built root exports match pinned upstream package |
 
@@ -59,14 +60,14 @@ json-constants/
 ├── src/
 │   ├── canonical.ts
 │   ├── generated/
-│   │   ├── canonical-types.ts
-│   │   └── constants.v1.json
+│   │   ├── constants.v1.ts
+│   │   └── canonical-types.ts
 │   ├── index.ts
 │   ├── networks.ts
 │   └── tokens.ts
 ├── scripts/
+│   ├── generate-canonical-module.mjs
 │   ├── generate-legacy.mjs
-│   ├── sync-canonical-json.mjs
 │   ├── validate-canonical.mjs
 │   └── verify-legacy-equivalence.mjs
 ├── dist/
@@ -99,12 +100,18 @@ There are no application tests. The important verification gate is `verify:legac
 
 ## Updating constants
 
+For normal constant additions or value changes, edit only `data/constants.v1.json`.
+
+Update `schema/constants.v1.schema.json` only when the shape changes, for example a new field, a type change, or a new enum value.
+
+Recommended flow:
+
 1. Edit `data/constants.v1.json`.
-2. Keep the file aligned with `schema/constants.v1.schema.json`.
+2. If the shape changed, update `schema/constants.v1.schema.json`.
 3. Run `yarn build`.
 4. Run `yarn verify:legacy-equivalence`.
 
-Do not edit `src/generated/canonical-types.ts`, `src/generated/constants.v1.json`, `src/networks.ts`, or `src/tokens.ts` by hand.
+Do not edit `src/generated/canonical-types.ts`, `src/generated/constants.v1.ts`, `src/networks.ts`, or `src/tokens.ts` by hand.
 
 ## Publish process
 

@@ -1,7 +1,7 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://github.com/across-protocol/json-constants/schema/constants.v1.schema.json",
-  "title": "Across Canonical Constants Schema",
+  "title": "ConstantsV1",
   "type": "object",
   "additionalProperties": false,
   "required": ["schemaVersion", "chains", "networks", "tokens", "tokenEquivalences"],
@@ -12,29 +12,29 @@
     "chains": {
       "type": "array",
       "items": {
-        "$ref": "#/$defs/chain"
+        "$ref": "#/definitions/chain"
       }
     },
     "networks": {
       "type": "array",
       "items": {
-        "$ref": "#/$defs/network"
+        "$ref": "#/definitions/network"
       }
     },
     "tokens": {
       "type": "array",
       "items": {
-        "$ref": "#/$defs/token"
+        "$ref": "#/definitions/token"
       }
     },
     "tokenEquivalences": {
       "type": "array",
       "items": {
-        "$ref": "#/$defs/tokenEquivalence"
+        "$ref": "#/definitions/tokenEquivalence"
       }
     }
   },
-  "$defs": {
+  "definitions": {
     "chainGroup": {
       "type": "string",
       "enum": ["mainnet", "testnet", "testnet_sepolia"]
@@ -65,7 +65,7 @@
         "groups": {
           "type": "array",
           "items": {
-            "$ref": "#/$defs/chainGroup"
+            "$ref": "#/definitions/chainGroup"
           }
         }
       }
@@ -94,7 +94,7 @@
           "minLength": 1
         },
         "family": {
-          "$ref": "#/$defs/chainFamily"
+          "$ref": "#/definitions/chainFamily"
         },
         "nativeToken": {
           "type": "string",
@@ -107,18 +107,18 @@
           "type": "string"
         },
         "cctpDomain": {
-          "$ref": "#/$defs/nullableInteger"
+          "$ref": "#/definitions/nullableInteger"
         },
         "oftEid": {
-          "$ref": "#/$defs/nullableInteger"
+          "$ref": "#/definitions/nullableInteger"
         },
         "hypDomainId": {
-          "$ref": "#/$defs/nullableInteger"
+          "$ref": "#/definitions/nullableInteger"
         },
         "groups": {
           "type": "array",
           "items": {
-            "$ref": "#/$defs/networkGroup"
+            "$ref": "#/definitions/networkGroup"
           }
         }
       }
@@ -163,7 +163,7 @@
         "addresses": {
           "type": "array",
           "items": {
-            "$ref": "#/$defs/tokenAddress"
+            "$ref": "#/definitions/tokenAddress"
           }
         }
       }

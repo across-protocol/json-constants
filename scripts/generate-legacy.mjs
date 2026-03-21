@@ -1,5 +1,3 @@
-/* eslint-disable node/no-unsupported-features/es-builtins, node/no-unsupported-features/node-builtins */
-
 import { readFileSync, writeFileSync } from "node:fs";
 
 const canonical = JSON.parse(readFileSync(new URL("../data/constants.v1.json", import.meta.url), "utf8"));
