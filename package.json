@@ -9,9 +9,6 @@
   "author": "hello@umaproject.org",
   "license": "AGPL-3.0-only",
   "private": false,
-  "engines": {
-    "node": ">=22.0.0"
-  },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",
     "access": "public"
