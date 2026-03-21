@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v3
+        with:
+          node-version: "22.18.0"
+
+      - name: Install dependencies
+        run: yarn install --frozen-lockfile
+
+      - name: Lint
+        run: yarn lint
+
+      - name: Build
+        run: yarn build
+
+      - name: Verify legacy equivalence
+        run: yarn verify:legacy-equivalence
+
+      - name: Verify generated files are up to date
+        run: |
+          if ! git diff --exit-code src/; then
+            echo "::error::Generated files are out of date. Run 'yarn build' and commit the result."
+            git diff src/
+            exit 1
+          fi
