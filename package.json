@@ -1,5 +1,5 @@
 {
-  "name": "@across-protocol/constants",
+  "name": "@across-protocol/json-constants",
   "version": "3.1.102",
   "description": "Export commonly re-used values for Across repositories",
   "repository": {

@@ -20,6 +20,13 @@ const buildChainGroup = (group) =>
     canonical.chains.filter((chain) => chain.groups.includes(group)).map((chain) => [chain.key, chain.chainId]),
   );
 
+const buildLegacyTestnetChainIds = () =>
+  Object.fromEntries(
+    canonical.chains
+      .filter((chain) => chain.groups.includes("testnet") || chain.groups.includes("testnet_sepolia"))
+      .map((chain) => [chain.key, chain.chainId]),
+  );
+
 const buildOftMap = (group) =>
   Object.fromEntries(
     canonical.networks
@@ -48,7 +55,7 @@ const buildNetworks = (group) =>
 
 const legacy = {
   TESTNET_SEPOLIA_CHAIN_IDs: buildChainGroup("testnet_sepolia"),
-  TESTNET_CHAIN_IDs: buildChainGroup("testnet"),
+  TESTNET_CHAIN_IDs: buildLegacyTestnetChainIds(),
   MAINNET_CHAIN_IDs: buildChainGroup("mainnet"),
   CHAIN_IDs: Object.fromEntries(canonical.chains.map((chain) => [chain.key, chain.chainId])),
   PRODUCTION_OFT_EIDs: buildOftMap("production"),

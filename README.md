@@ -1,25 +1,25 @@
 # Across Constants
 
-[![npm](https://img.shields.io/npm/v/@across-protocol/constants)](https://www.npmjs.com/package/@across-protocol/constants)
+[![npm](https://img.shields.io/npm/v/@across-protocol/json-constants)](https://www.npmjs.com/package/@across-protocol/json-constants)
 
 Shared library exporting network, token, and address definitions used across the Across Protocol ecosystem.
 
 This package now has two public surfaces:
 
-- The root package, `@across-protocol/constants`, which preserves the existing TypeScript legacy API.
+- The root package, `@across-protocol/json-constants`, which preserves the existing TypeScript legacy API.
 - A canonical language-agnostic contract consisting of:
   - `data/constants.v1.json`
   - `schema/constants.v1.schema.json`
-  - `@across-protocol/constants/canonical`
+  - `@across-protocol/json-constants/canonical`
 
 ## Installation
 
 ```bash
 # npm
-npm install @across-protocol/constants
+npm install @across-protocol/json-constants
 
 # yarn
-yarn add @across-protocol/constants
+yarn add @across-protocol/json-constants
 ```
 
 ## Usage
@@ -27,7 +27,7 @@ yarn add @across-protocol/constants
 Legacy TypeScript surface:
 
 ```ts
-import { TOKEN_SYMBOLS_MAP } from "@across-protocol/constants"
+import { TOKEN_SYMBOLS_MAP } from "@across-protocol/json-constants"
 
 const usdc = TOKEN_SYMBOLS_MAP.USDC
 console.log(usdc.decimals)
@@ -37,7 +37,7 @@ console.log(usdc.addresses[1])
 Canonical TypeScript surface:
 
 ```ts
-import { CONSTANTS_V1 } from "@across-protocol/constants/canonical"
+import { CONSTANTS_V1 } from "@across-protocol/json-constants/canonical"
 
 const mainnet = CONSTANTS_V1.networks.find((network) => network.chainId === 1)
 console.log(mainnet?.name)
@@ -45,12 +45,12 @@ console.log(mainnet?.name)
 
 ## Package Layout
 
-| Surface                                | Description                                        |
-| -------------------------------------- | -------------------------------------------------- |
-| `@across-protocol/constants`           | Backward-compatible legacy TypeScript exports      |
-| `@across-protocol/constants/canonical` | Canonical TypeScript wrapper around canonical JSON |
-| `data/constants.v1.json`               | Canonical source of truth                          |
-| `schema/constants.v1.schema.json`      | Canonical JSON Schema                              |
+| Surface                                     | Description                                        |
+| ------------------------------------------- | -------------------------------------------------- |
+| `@across-protocol/json-constants`           | Backward-compatible legacy TypeScript exports      |
+| `@across-protocol/json-constants/canonical` | Canonical TypeScript wrapper around canonical JSON |
+| `data/constants.v1.json`                    | Canonical source of truth                          |
+| `schema/constants.v1.schema.json`           | Canonical JSON Schema                              |
 
 The canonical JSON is the source of truth. The legacy root TypeScript exports are generated from it during `yarn build`.
 
@@ -93,6 +93,7 @@ Do not edit generated files in `src/generated/`, `src/networks.ts`, or `src/toke
 - Canonical TypeScript types are generated from JSON Schema with `json-schema-to-typescript`.
 - The canonical TypeScript runtime module is generated from `data/constants.v1.json`.
 - Legacy TypeScript exports are generated from canonical JSON by `scripts/generate-legacy.mjs`.
+- `TESTNET_CHAIN_IDs` intentionally preserves the legacy behavior of including both `testnet` and `testnet_sepolia` chains.
 
 ## Publishing
 

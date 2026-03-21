@@ -1,6 +1,6 @@
 # AGENTS.md - constants
 
-This repository contains `@across-protocol/constants` — a shared library exporting network, token, and address definitions used across the Across Protocol ecosystem.
+This repository contains `@across-protocol/json-constants` — a shared library exporting network, token, and address definitions used across the Across Protocol ecosystem.
 
 ## How to use docs in this repo
 
@@ -111,6 +111,10 @@ Recommended flow:
 3. Run `yarn build`.
 4. Run `yarn verify:legacy-equivalence`.
 
+Legacy compatibility note:
+
+- `TESTNET_CHAIN_IDs` must continue to include both `testnet` and `testnet_sepolia` chains, matching the historical TypeScript API.
+
 Do not edit `src/generated/canonical-types.ts`, `src/generated/constants.v1.ts`, `src/networks.ts`, or `src/tokens.ts` by hand.
 
 ## Publish process
@@ -124,5 +128,5 @@ Do not edit `src/generated/canonical-types.ts`, `src/generated/constants.v1.ts`,
 ## Consumers
 
 - Existing TypeScript consumers should continue using the root package exports.
-- TypeScript consumers that want the language-agnostic shape can use `@across-protocol/constants/canonical`.
+- TypeScript consumers that want the language-agnostic shape can use `@across-protocol/json-constants/canonical`.
 - Non-TypeScript consumers should consume `data/constants.v1.json` against `schema/constants.v1.schema.json`.
