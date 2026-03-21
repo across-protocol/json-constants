@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/across-protocol/json-constants/schema/constants.v1.schema.json",
+  "title": "Across Canonical Constants Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "chains", "networks", "tokens", "tokenEquivalences"],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "chains": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/chain"
+      }
+    },
+    "networks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/network"
+      }
+    },
+    "tokens": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/token"
+      }
+    },
+    "tokenEquivalences": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tokenEquivalence"
+      }
+    }
+  },
+  "$defs": {
+    "chainGroup": {
+      "type": "string",
+      "enum": ["mainnet", "testnet", "testnet_sepolia"]
+    },
+    "networkGroup": {
+      "type": "string",
+      "enum": ["production", "test"]
+    },
+    "chainFamily": {
+      "type": "string",
+      "enum": ["none", "op_stack", "orbit", "zk_stack", "svm"]
+    },
+    "nullableInteger": {
+      "type": ["integer", "null"]
+    },
+    "chain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "chainId", "groups"],
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "chainId": {
+          "type": "integer"
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/chainGroup"
+          }
+        }
+      }
+    },
+    "network": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "chainId",
+        "name",
+        "family",
+        "nativeToken",
+        "publicRpc",
+        "blockExplorer",
+        "cctpDomain",
+        "oftEid",
+        "hypDomainId",
+        "groups"
+      ],
+      "properties": {
+        "chainId": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "family": {
+          "$ref": "#/$defs/chainFamily"
+        },
+        "nativeToken": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publicRpc": {
+          "type": "string"
+        },
+        "blockExplorer": {
+          "type": "string"
+        },
+        "cctpDomain": {
+          "$ref": "#/$defs/nullableInteger"
+        },
+        "oftEid": {
+          "$ref": "#/$defs/nullableInteger"
+        },
+        "hypDomainId": {
+          "$ref": "#/$defs/nullableInteger"
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/networkGroup"
+          }
+        }
+      }
+    },
+    "tokenAddress": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["chainId", "address"],
+      "properties": {
+        "chainId": {
+          "type": "integer"
+        },
+        "address": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "token": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "symbol", "decimals", "coingeckoId", "addresses"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "symbol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "decimals": {
+          "type": "integer"
+        },
+        "coingeckoId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "l1TokenDecimals": {
+          "type": "integer"
+        },
+        "addresses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/tokenAddress"
+          }
+        }
+      }
+    },
+    "tokenEquivalence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["symbol", "targetSymbol"],
+      "properties": {
+        "symbol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "targetSymbol": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

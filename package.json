@@ -4,7 +4,7 @@
   "description": "Export commonly re-used values for Across repositories",
   "repository": {
     "type": "git",
-    "url": "https://github.com/across-protocol/constants"
+    "url": "https://github.com/across-protocol/json-constants"
   },
   "author": "hello@umaproject.org",
   "license": "AGPL-3.0-only",
@@ -15,7 +15,9 @@
   },
   "type": "module",
   "files": [
-    "/dist/**/*"
+    "/dist/**/*",
+    "/data/**/*",
+    "/schema/**/*"
   ],
   "scripts": {
     "lint": "yarn eslint && yarn prettier --list-different",
@@ -23,15 +25,23 @@
     "prettier": "prettier .",
     "eslint": "eslint .",
     "prepare": "yarn build",
-    "build": "yarn run clean && yarn run build:cjs && yarn run build:esm && yarn run build:types",
+    "build": "yarn run clean && yarn run validate:canonical && yarn run generate && yarn run build:cjs && yarn run build:esm && yarn run build:types && yarn run format:generated",
+    "validate:canonical": "node scripts/validate-canonical.mjs",
+    "generate": "yarn run generate:canonical-types && yarn run sync:canonical-json && yarn run generate:legacy",
+    "generate:canonical-types": "json2ts -i schema/constants.v1.schema.json -o src/generated/canonical-types.ts --unknownAny=false",
+    "sync:canonical-json": "node scripts/sync-canonical-json.mjs",
+    "generate:legacy": "node scripts/generate-legacy.mjs",
     "build:cjs": "tsc --project tsconfig.json --module commonjs --outDir ./dist/cjs --removeComments --verbatimModuleSyntax false && echo > ./dist/cjs/package.json '{\"type\":\"commonjs\"}'",
     "build:esm": "tsc --project tsconfig.json --module es2015 --outDir ./dist/esm && echo > ./dist/esm/package.json '{\"type\":\"module\",\"sideEffects\":false}'",
     "build:types": "tsc --project tsconfig.json --module esnext --declarationDir ./dist/types --emitDeclarationOnly --declaration --declarationMap",
-    "clean": "rm -rf ./dist"
+    "verify:legacy-equivalence": "node scripts/verify-legacy-equivalence.mjs",
+    "format:generated": "prettier --write data/constants.v1.json src/generated/canonical-types.ts src/generated/constants.v1.json src/networks.ts src/tokens.ts",
+    "clean": "rm -rf ./dist ./src/generated ./src/networks.ts ./src/tokens.ts"
   },
   "devDependencies": {
     "@typescript-eslint/eslint-plugin": "^6.7.3",
     "@typescript-eslint/parser": "^6.7.3",
+    "ajv": "^8.18.0",
     "eslint": "^8.50.0",
     "eslint-config-prettier": "^9.0.0",
     "eslint-config-standard": "^17.1.0",
@@ -40,8 +50,10 @@
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-prettier": "^5.0.0",
     "eslint-plugin-promise": "^6.1.1",
+    "json-schema-to-typescript": "^15.0.4",
     "prettier": "^3.0.3",
-    "typescript": "^5.2.2"
+    "typescript": "^5.2.2",
+    "upstream-legacy-constants": "npm:@across-protocol/constants@3.1.102"
   },
   "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.js",
@@ -53,6 +65,13 @@
       "import": "./dist/esm/index.js",
       "types": "./dist/types/index.d.ts"
     },
+    "./canonical": {
+      "require": "./dist/cjs/canonical.js",
+      "import": "./dist/esm/canonical.js",
+      "types": "./dist/types/canonical.d.ts"
+    },
+    "./data/*": "./data/*",
+    "./schema/*": "./schema/*",
     "./dist/cjs/*": {
       "require": "./dist/cjs/*.js",
       "import": "./dist/esm/*.js"

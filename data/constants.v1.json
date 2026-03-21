@@ -1,0 +1,2444 @@
+{
+  "schemaVersion": 1,
+  "chains": [
+    {
+      "key": "ALEPH_ZERO",
+      "chainId": 41455,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "ARBITRUM",
+      "chainId": 42161,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "BASE",
+      "chainId": 8453,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "BLAST",
+      "chainId": 81457,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "BOB",
+      "chainId": 60808,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "BSC",
+      "chainId": 56,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "BOBA",
+      "chainId": 288,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "HYPEREVM",
+      "chainId": 999,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "HYPERCORE",
+      "chainId": 1337,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "INK",
+      "chainId": 57073,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "LENS",
+      "chainId": 232,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "LIGHTER",
+      "chainId": 2337,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "LINEA",
+      "chainId": 59144,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "LISK",
+      "chainId": 1135,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "MAINNET",
+      "chainId": 1,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "MEGAETH",
+      "chainId": 4326,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "MODE",
+      "chainId": 34443,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "MONAD",
+      "chainId": 143,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "OPTIMISM",
+      "chainId": 10,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "PLASMA",
+      "chainId": 9745,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "POLYGON",
+      "chainId": 137,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "REDSTONE",
+      "chainId": 690,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "SCROLL",
+      "chainId": 534352,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "SONEIUM",
+      "chainId": 1868,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "SUPERSEED",
+      "chainId": 5330,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "TEMPO",
+      "chainId": 4217,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "UNICHAIN",
+      "chainId": 130,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "WORLD_CHAIN",
+      "chainId": 480,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "ZK_SYNC",
+      "chainId": 324,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "ZORA",
+      "chainId": 7777777,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "SOLANA",
+      "chainId": 34268394551451,
+      "groups": ["mainnet"]
+    },
+    {
+      "key": "ARBITRUM_SEPOLIA",
+      "chainId": 421614,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "BASE_SEPOLIA",
+      "chainId": 84532,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "BLAST_SEPOLIA",
+      "chainId": 168587773,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "BOB_SEPOLIA",
+      "chainId": 808813,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "HYPEREVM_TESTNET",
+      "chainId": 998,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "INK_SEPOLIA",
+      "chainId": 763373,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "TATARA",
+      "chainId": 129399,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "LENS_SEPOLIA",
+      "chainId": 37111,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "LISK_SEPOLIA",
+      "chainId": 4202,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "MODE_SEPOLIA",
+      "chainId": 919,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "MONAD_TESTNET",
+      "chainId": 10143,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "OPTIMISM_SEPOLIA",
+      "chainId": 11155420,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "PLASMA_TESTNET",
+      "chainId": 9746,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "POLYGON_AMOY",
+      "chainId": 80002,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "SCROLL_SEPOLIA",
+      "chainId": 534351,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "SEPOLIA",
+      "chainId": 11155111,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "UNICHAIN_SEPOLIA",
+      "chainId": 1301,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "ZK_SYNC_SEPOLIA",
+      "chainId": 300,
+      "groups": ["testnet", "testnet_sepolia"]
+    },
+    {
+      "key": "SOLANA_DEVNET",
+      "chainId": 133268194659241,
+      "groups": ["testnet"]
+    }
+  ],
+  "networks": [
+    {
+      "chainId": 41455,
+      "name": "Aleph Zero",
+      "family": "orbit",
+      "nativeToken": "AZERO",
+      "publicRpc": "https://rpc.alephzero.raas.gelato.cloud",
+      "blockExplorer": "https://evm-explorer.alephzero.org",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 42161,
+      "name": "Arbitrum One",
+      "family": "none",
+      "nativeToken": "ETH",
+      "publicRpc": "https://arb1.arbitrum.io/rpc",
+      "blockExplorer": "https://arbiscan.io",
+      "cctpDomain": 3,
+      "oftEid": 30110,
+      "hypDomainId": 42161,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 8453,
+      "name": "Base",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://mainnet.base.org",
+      "blockExplorer": "https://basescan.org",
+      "cctpDomain": 6,
+      "oftEid": 30184,
+      "hypDomainId": 8453,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 81457,
+      "name": "Blast",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://rpc.blast.io",
+      "blockExplorer": "https://blastscan.io",
+      "cctpDomain": null,
+      "oftEid": 30243,
+      "hypDomainId": 81457,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 56,
+      "name": "BNB Smart Chain",
+      "family": "none",
+      "nativeToken": "BNB",
+      "publicRpc": "https://bsc-dataseed1.binance.org",
+      "blockExplorer": "https://bscscan.com",
+      "cctpDomain": null,
+      "oftEid": 30102,
+      "hypDomainId": 56,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 288,
+      "name": "Boba",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://mainnet.boba.network",
+      "blockExplorer": "https://blockexplorer.boba.network",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 999,
+      "name": "HyperEVM",
+      "family": "none",
+      "nativeToken": "HYPE",
+      "publicRpc": "https://rpc.hyperliquid.xyz/evm",
+      "blockExplorer": "https://hyperevmscan.io/",
+      "cctpDomain": 19,
+      "oftEid": 30367,
+      "hypDomainId": 999,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 1337,
+      "name": "HyperCore",
+      "family": "none",
+      "nativeToken": "HYPE",
+      "publicRpc": "https://api.hyperliquid.xyz",
+      "blockExplorer": "https://app.hyperliquid.xyz/explorer",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 57073,
+      "name": "Ink",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://rpc-gel.inkonchain.com",
+      "blockExplorer": "https://explorer.inkonchain.com",
+      "cctpDomain": 21,
+      "oftEid": 30339,
+      "hypDomainId": 57073,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 232,
+      "name": "Lens",
+      "family": "zk_stack",
+      "nativeToken": "WGHO",
+      "publicRpc": "https://api.lens.matterhosted.dev",
+      "blockExplorer": "https://explorer.lens.xyz",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 2337,
+      "name": "Lighter",
+      "family": "none",
+      "nativeToken": "LIT",
+      "publicRpc": "https://mainnet.zklighter.elliot.ai",
+      "blockExplorer": "https://app.lighter.xyz/explorer",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 59144,
+      "name": "Linea",
+      "family": "none",
+      "nativeToken": "ETH",
+      "publicRpc": "https://rpc.linea.build",
+      "blockExplorer": "https://lineascan.build",
+      "cctpDomain": 11,
+      "oftEid": null,
+      "hypDomainId": 59144,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 1135,
+      "name": "Lisk",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://rpc.api.lisk.com",
+      "blockExplorer": "https://blockscout.lisk.com",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 1,
+      "name": "Mainnet",
+      "family": "none",
+      "nativeToken": "ETH",
+      "publicRpc": "https://eth.llamarpc.com",
+      "blockExplorer": "https://etherscan.io",
+      "cctpDomain": 0,
+      "oftEid": 30101,
+      "hypDomainId": 1,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 4326,
+      "name": "MegaETH",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://mainnet.megaeth.com/rpc",
+      "blockExplorer": "https://megaeth.blockscout.com",
+      "cctpDomain": null,
+      "oftEid": 30398,
+      "hypDomainId": 4326,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 34443,
+      "name": "Mode",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://mainnet.mode.network",
+      "blockExplorer": "https://explorer.mode.network",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": 34443,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 143,
+      "name": "Monad",
+      "family": "none",
+      "nativeToken": "MON",
+      "publicRpc": "https://rpc-mainnet.monadinfra.com",
+      "blockExplorer": "https://monadvision.com",
+      "cctpDomain": 15,
+      "oftEid": 30390,
+      "hypDomainId": 143,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 10,
+      "name": "Optimism",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://mainnet.optimism.io",
+      "blockExplorer": "https://optimistic.etherscan.io",
+      "cctpDomain": 2,
+      "oftEid": 30111,
+      "hypDomainId": 10,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 9745,
+      "name": "Plasma",
+      "family": "none",
+      "nativeToken": "XPL",
+      "publicRpc": "https://rpc.plasma.to",
+      "blockExplorer": "https://plasmascan.to",
+      "cctpDomain": null,
+      "oftEid": 30383,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 137,
+      "name": "Polygon",
+      "family": "none",
+      "nativeToken": "POL",
+      "publicRpc": "https://polygon-rpc.com",
+      "blockExplorer": "https://polygonscan.com",
+      "cctpDomain": 7,
+      "oftEid": 30109,
+      "hypDomainId": 137,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 690,
+      "name": "Redstone",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://rpc.redstonechain.com",
+      "blockExplorer": "https://explorer.redstone.xyz",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": 690,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 534352,
+      "name": "Scroll",
+      "family": "none",
+      "nativeToken": "ETH",
+      "publicRpc": "https://rpc.scroll.io",
+      "blockExplorer": "https://scrollscan.com",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 1868,
+      "name": "Soneium",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://rpc.soneium.org",
+      "blockExplorer": "https://soneium.blockscout.com",
+      "cctpDomain": null,
+      "oftEid": 30340,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 5330,
+      "name": "Superseed",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://mainnet.superseed.xyz",
+      "blockExplorer": "",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 4217,
+      "name": "Tempo",
+      "family": "none",
+      "nativeToken": "pathUSD",
+      "publicRpc": "https://rpc.tempo.xyz",
+      "blockExplorer": "https://explore.mainnet.tempo.xyz",
+      "cctpDomain": null,
+      "oftEid": 30410,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 130,
+      "name": "Unichain",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://mainnet.unichain.org/",
+      "blockExplorer": "https://uniscan.xyz",
+      "cctpDomain": 10,
+      "oftEid": 30320,
+      "hypDomainId": 130,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 480,
+      "name": "World Chain",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://worldchain-mainnet.g.alchemy.com/public",
+      "blockExplorer": "https://worldchain-mainnet-explorer.alchemy.com",
+      "cctpDomain": 14,
+      "oftEid": 30319,
+      "hypDomainId": 480,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 324,
+      "name": "zkSync",
+      "family": "none",
+      "nativeToken": "ETH",
+      "publicRpc": "https://mainnet.era.zksync.io",
+      "blockExplorer": "https://explorer.zksync.io",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": 324,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 7777777,
+      "name": "Zora",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://rpc.zora.energy",
+      "blockExplorer": "https://zorascan.xyz",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 34268394551451,
+      "name": "Solana",
+      "family": "svm",
+      "nativeToken": "SOL",
+      "publicRpc": "https://api.mainnet-beta.solana.com",
+      "blockExplorer": "https://solscan.io",
+      "cctpDomain": 5,
+      "oftEid": 30168,
+      "hypDomainId": 1399811149,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 421614,
+      "name": "Arbitrum Sepolia",
+      "family": "none",
+      "nativeToken": "ETH",
+      "publicRpc": "https://sepolia-rollup.arbitrum.io/rpc",
+      "blockExplorer": "https://sepolia.arbiscan.io",
+      "cctpDomain": 3,
+      "oftEid": 40231,
+      "hypDomainId": 421614,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 84532,
+      "name": "Base Sepolia",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://sepolia.base.org",
+      "blockExplorer": "https://sepolia.basescan.org",
+      "cctpDomain": 6,
+      "oftEid": 40245,
+      "hypDomainId": 84532,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 168587773,
+      "name": "Blast Sepolia",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://sepolia.blast.io",
+      "blockExplorer": "https://sepolia.blastscan.io",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": 168587773,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 808813,
+      "name": "BOB Sepolia",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://bob-sepolia.rpc.gobob.xyz",
+      "blockExplorer": "https://bob-sepolia.explorer.gobob.xyz",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 998,
+      "name": "HyperEVM Testnet",
+      "family": "none",
+      "nativeToken": "HYPE",
+      "publicRpc": "https://rpc.hyperliquid-testnet.xyz/evm",
+      "blockExplorer": "https://testnet.purrsec.com/",
+      "cctpDomain": 19,
+      "oftEid": 40362,
+      "hypDomainId": 998,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 129399,
+      "name": "Tatara",
+      "family": "none",
+      "nativeToken": "ETH",
+      "publicRpc": "",
+      "blockExplorer": "",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["production"]
+    },
+    {
+      "chainId": 37111,
+      "name": "Lens Sepolia",
+      "family": "zk_stack",
+      "nativeToken": "GRASS",
+      "publicRpc": "https://rpc.testnet.lens.dev",
+      "blockExplorer": "https://block-explorer.testnet.lens.dev",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 4202,
+      "name": "Lisk Sepolia",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://rpc.sepolia-api.lisk.com",
+      "blockExplorer": "https://sepolia-blockscout.lisk.com",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 919,
+      "name": "Mode Sepolia",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://sepolia.mode.network",
+      "blockExplorer": "https://sepolia.explorer.mode.network",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": 919,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 10143,
+      "name": "Monad Testnet",
+      "family": "none",
+      "nativeToken": "MON",
+      "publicRpc": "https://testnet-rpc.monad.xyz",
+      "blockExplorer": "https://testnet.monvision.io",
+      "cctpDomain": 15,
+      "oftEid": 40204,
+      "hypDomainId": 10143,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 11155420,
+      "name": "Optimism Sepolia",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://sepolia.optimism.io",
+      "blockExplorer": "https://sepolia-optimism.etherscan.io",
+      "cctpDomain": 2,
+      "oftEid": 40232,
+      "hypDomainId": 11155420,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 9746,
+      "name": "Plasma Testnet",
+      "family": "none",
+      "nativeToken": "XPL",
+      "publicRpc": "https://testnet-rpc.plasma.to/",
+      "blockExplorer": "https://testnet.plasmascan.to/",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 80002,
+      "name": "Polygon Amoy",
+      "family": "none",
+      "nativeToken": "POL",
+      "publicRpc": "https://rpc-amoy.polygon.technology",
+      "blockExplorer": "https://amoy.polygonscan.com",
+      "cctpDomain": 7,
+      "oftEid": 40267,
+      "hypDomainId": 80002,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 534351,
+      "name": "Scroll Sepolia",
+      "family": "none",
+      "nativeToken": "ETH",
+      "publicRpc": "https://sepolia-rpc.scroll.io",
+      "blockExplorer": "https://sepolia.scrollscan.com",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": null,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 11155111,
+      "name": "Sepolia",
+      "family": "none",
+      "nativeToken": "ETH",
+      "publicRpc": "https://sepolia.drpc.org",
+      "blockExplorer": "https://sepolia.etherscan.io",
+      "cctpDomain": 0,
+      "oftEid": 40161,
+      "hypDomainId": 11155111,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 1301,
+      "name": "Unichain Sepolia",
+      "family": "op_stack",
+      "nativeToken": "ETH",
+      "publicRpc": "https://sepolia.unichain.org",
+      "blockExplorer": "https://sepolia.uniscan.xyz",
+      "cctpDomain": 10,
+      "oftEid": 40333,
+      "hypDomainId": 1301,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 300,
+      "name": "zkSync Sepolia",
+      "family": "none",
+      "nativeToken": "ETH",
+      "publicRpc": "https://sepolia.era.zksync.dev",
+      "blockExplorer": "https://sepolia-era.zksync.network",
+      "cctpDomain": null,
+      "oftEid": null,
+      "hypDomainId": 300,
+      "groups": ["test"]
+    },
+    {
+      "chainId": 133268194659241,
+      "name": "Solana Devnet",
+      "family": "svm",
+      "nativeToken": "SOL",
+      "publicRpc": "https://api.devnet.solana.com",
+      "blockExplorer": "https://explorer.solana.com/?cluster=devnet",
+      "cctpDomain": 5,
+      "oftEid": 40168,
+      "hypDomainId": 1399811151,
+      "groups": ["test"]
+    }
+  ],
+  "tokens": [
+    {
+      "name": "Across Protocol Token",
+      "symbol": "ACX",
+      "decimals": 18,
+      "coingeckoId": "across-protocol",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x44108f0223A3C3028F5Fe7AEC7f9bb2E66beF82F"
+        },
+        {
+          "chainId": 10,
+          "address": "0xFf733b2A3557a7ed6697007ab5D11B79FdD1b76B"
+        },
+        {
+          "chainId": 137,
+          "address": "0xF328b73B6c685831F238c30a23Fc19140CB4D8FC"
+        },
+        {
+          "chainId": 288,
+          "address": "0x96821b258955587069F680729cD77369C0892B40"
+        },
+        {
+          "chainId": 42161,
+          "address": "0x53691596d1BCe8CEa565b84d4915e69e03d9C99d"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0x49fCaC04AE71dbD074304Fb12071bD771e0E927A"
+        }
+      ]
+    },
+    {
+      "name": "Arbitrum",
+      "symbol": "ARB",
+      "decimals": 18,
+      "coingeckoId": "arbitrum",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xB50721BCf8d664c30412Cfbc6cf7a15145234ad1"
+        },
+        {
+          "chainId": 42161,
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548"
+        }
+      ]
+    },
+    {
+      "name": "Aleph Zero",
+      "symbol": "AZERO",
+      "decimals": 18,
+      "coingeckoId": "aleph-zero",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xdD0ae774F7E300CdAA4EA371cD55169665Ee6AFe"
+        },
+        {
+          "chainId": 41455,
+          "address": "0xb7Da55D7040ef9C887e20374D76A88F93A59119E"
+        }
+      ]
+    },
+    {
+      "name": "Badger",
+      "symbol": "BADGER",
+      "decimals": 18,
+      "coingeckoId": "badger-dao",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x3472A5A71965499acd81997a54BBA8D852C6E53d"
+        },
+        {
+          "chainId": 137,
+          "address": "0x1FcbE5937B0cc2adf69772D228fA4205aCF4D9b2"
+        },
+        {
+          "chainId": 42161,
+          "address": "0xBfa641051Ba0a0Ad1b0AcF549a89536A0D76472E"
+        }
+      ]
+    },
+    {
+      "name": "Balancer",
+      "symbol": "BAL",
+      "decimals": 18,
+      "coingeckoId": "balancer",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xba100000625a3754423978a60c9317c58a424e3D"
+        },
+        {
+          "chainId": 10,
+          "address": "0xFE8B128bA8C78aabC59d4c64cEE7fF28e9379921"
+        },
+        {
+          "chainId": 137,
+          "address": "0x9a71012B13CA4d3D0Cdc72A177DF3ef03b0E76A3"
+        },
+        {
+          "chainId": 8453,
+          "address": "0x4158734D47Fc9692176B5085E0F52ee0Da5d47F1"
+        },
+        {
+          "chainId": 42161,
+          "address": "0x040d1EdC9569d4Bab2D15287Dc5A4F10F56a56B8"
+        },
+        {
+          "chainId": 59144,
+          "address": "0x660edb0A46c3f69be9eFF5446318593b9469F9e2"
+        }
+      ]
+    },
+    {
+      "name": "BNB",
+      "symbol": "BNB",
+      "decimals": 18,
+      "coingeckoId": "binancecoin",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xB8c77482e45F1F44dE1745F52C74426C631bDD52"
+        },
+        {
+          "chainId": 56,
+          "address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c"
+        }
+      ]
+    },
+    {
+      "name": "Boba",
+      "symbol": "BOBA",
+      "decimals": 18,
+      "coingeckoId": "boba-network",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x42bBFa2e77757C645eeaAd1655E0911a7553Efbc"
+        },
+        {
+          "chainId": 288,
+          "address": "0xa18bF3994C0Cc6E3b63ac420308E5383f53120D7"
+        }
+      ]
+    },
+    {
+      "name": "PancakeSwap Token",
+      "symbol": "CAKE",
+      "decimals": 18,
+      "coingeckoId": "pancakeswap-token",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x152649eA73beAb28c5b49B26eb48f7EAD6d4c898"
+        },
+        {
+          "chainId": 56,
+          "address": "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82"
+        }
+      ]
+    },
+    {
+      "name": "Dai Stablecoin",
+      "symbol": "DAI",
+      "decimals": 18,
+      "coingeckoId": "dai",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x6B175474E89094C44Da98b954EedeAC495271d0F"
+        },
+        {
+          "chainId": 10,
+          "address": "0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1"
+        },
+        {
+          "chainId": 137,
+          "address": "0x8f3Cf7ad23Cd3CaDbD9735AFf958023239c6A063"
+        },
+        {
+          "chainId": 288,
+          "address": "0xf74195Bb8a5cf652411867c5C2C5b8C2a402be35"
+        },
+        {
+          "chainId": 324,
+          "address": "0x4B9eb6c0b6ea15176BBF62841C6B2A8a398cb656"
+        },
+        {
+          "chainId": 8453,
+          "address": "0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb"
+        },
+        {
+          "chainId": 42161,
+          "address": "0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1"
+        },
+        {
+          "chainId": 59144,
+          "address": "0x4AF15ec2A0BD43Db75dd04E62FAA3B8EF36b00d5"
+        }
+      ]
+    },
+    {
+      "name": "Ether",
+      "symbol": "ETH",
+      "decimals": 18,
+      "coingeckoId": "ethereum",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+        },
+        {
+          "chainId": 10,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 56,
+          "address": "0x2170Ed0880ac9A755fd29B2688956BD959F933F8"
+        },
+        {
+          "chainId": 130,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 137,
+          "address": "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619"
+        },
+        {
+          "chainId": 232,
+          "address": "0xE5ecd226b3032910CEaa43ba92EE8232f8237553"
+        },
+        {
+          "chainId": 288,
+          "address": "0xDeadDeAddeAddEAddeadDEaDDEAdDeaDDeAD0000"
+        },
+        {
+          "chainId": 300,
+          "address": "0x2D6Db36B3117802E996f13073A08A685D3FeF7eD"
+        },
+        {
+          "chainId": 324,
+          "address": "0x5AEa5775959fBC2557Cc8789bC1bf90A239D9a91"
+        },
+        {
+          "chainId": 480,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 690,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 919,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 1135,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 1301,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 1868,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 4202,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 4326,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 8453,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 9745,
+          "address": "0x9895D81bB462A195b4922ED7De0e3ACD007c32CB"
+        },
+        {
+          "chainId": 34443,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 37111,
+          "address": "0xaA91D645D7a6C1aeaa5988e0547267B77d33fe16"
+        },
+        {
+          "chainId": 41455,
+          "address": "0xB3f0eE446723f4258862D949B4c9688e7e7d35d3"
+        },
+        {
+          "chainId": 42161,
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1"
+        },
+        {
+          "chainId": 57073,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 59144,
+          "address": "0xe5D7C2a44FfDDf6b295A15c148167daaAf5Cf34f"
+        },
+        {
+          "chainId": 60808,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 80002,
+          "address": "0x52eF3d68BaB452a294342DC3e5f464d7f610f72E"
+        },
+        {
+          "chainId": 81457,
+          "address": "0x4300000000000000000000000000000000000004"
+        },
+        {
+          "chainId": 84532,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 421614,
+          "address": "0x980B62Da83eFf3D4576C647993b0c1D7faf17c73"
+        },
+        {
+          "chainId": 534351,
+          "address": "0x5300000000000000000000000000000000000004"
+        },
+        {
+          "chainId": 534352,
+          "address": "0x5300000000000000000000000000000000000004"
+        },
+        {
+          "chainId": 763373,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 808813,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 7777777,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0xfFf9976782d46CC05630D1f6eBAb18b2324d6B14"
+        },
+        {
+          "chainId": 11155420,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 168587773,
+          "address": "0x4200000000000000000000000000000000000023"
+        }
+      ]
+    },
+    {
+      "name": "Renzo Restaked ETH",
+      "symbol": "ezETH",
+      "decimals": 18,
+      "coingeckoId": "renzo-restaked-eth",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xbf5495Efe5DB9ce00f80364C8B423567e58d2110"
+        },
+        {
+          "chainId": 10,
+          "address": "0x2416092f143378750bb29b79eD961ab195CcEea5"
+        },
+        {
+          "chainId": 56,
+          "address": "0x2416092f143378750bb29b79eD961ab195CcEea5"
+        },
+        {
+          "chainId": 130,
+          "address": "0x2416092f143378750bb29b79eD961ab195CcEea5"
+        },
+        {
+          "chainId": 480,
+          "address": "0x2416092f143378750bb29b79eD961ab195CcEea5"
+        },
+        {
+          "chainId": 8453,
+          "address": "0x2416092f143378750bb29b79eD961ab195CcEea5"
+        },
+        {
+          "chainId": 34443,
+          "address": "0x2416092f143378750bb29b79eD961ab195CcEea5"
+        },
+        {
+          "chainId": 42161,
+          "address": "0x2416092f143378750bb29b79eD961ab195CcEea5"
+        },
+        {
+          "chainId": 59144,
+          "address": "0x2416092f143378750bb29b79eD961ab195CcEea5"
+        },
+        {
+          "chainId": 81457,
+          "address": "0x2416092f143378750bb29b79eD961ab195CcEea5"
+        }
+      ]
+    },
+    {
+      "name": "Gho Token",
+      "symbol": "GHO",
+      "decimals": 18,
+      "coingeckoId": "gho",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x40D16FC0246aD3160Ccc09B8D0D3A2cD28aE6C2f"
+        },
+        {
+          "chainId": 232,
+          "address": "0x000000000000000000000000000000000000800A"
+        },
+        {
+          "chainId": 84532,
+          "address": "0x7CFa3f3d1cded0Da930881c609D4Dbf0012c14Bb"
+        },
+        {
+          "chainId": 421614,
+          "address": "0xb13Cfa6f8B2Eed2C37fB00fF0c1A59807C585810"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0xc4bF5CbDaBE595361438F8c6a187bDc330539c60"
+        },
+        {
+          "chainId": 11155420,
+          "address": "0xb13Cfa6f8B2Eed2C37fB00fF0c1A59807C585810"
+        }
+      ]
+    },
+    {
+      "name": "Grass",
+      "symbol": "GRASS",
+      "decimals": 18,
+      "coingeckoId": "gho",
+      "addresses": [
+        {
+          "chainId": 37111,
+          "address": "0xeee5a340Cdc9c179Db25dea45AcfD5FE8d4d3eB8"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0x2Be68B15c693D3b5747F9F0D49D30A2E81BAA2Df"
+        }
+      ]
+    },
+    {
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "decimals": 18,
+      "coingeckoId": "hyperliquid",
+      "addresses": [
+        {
+          "chainId": 998,
+          "address": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "chainId": 999,
+          "address": "0x5555555555555555555555555555555555555555"
+        }
+      ]
+    },
+    {
+      "name": "Wrapped Hyperliquid",
+      "symbol": "WHYPE",
+      "decimals": 18,
+      "coingeckoId": "hyperliquid",
+      "addresses": [
+        {
+          "chainId": 998,
+          "address": "0x5555555555555555555555555555555555555555"
+        },
+        {
+          "chainId": 999,
+          "address": "0x5555555555555555555555555555555555555555"
+        }
+      ]
+    },
+    {
+      "name": "Lisk",
+      "symbol": "LSK",
+      "decimals": 18,
+      "coingeckoId": "lisk",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x6033F7f88332B8db6ad452B7C6D5bB643990aE3f"
+        },
+        {
+          "chainId": 1135,
+          "address": "0xac485391EB2d7D88253a7F1eF18C37f4242D1A24"
+        }
+      ]
+    },
+    {
+      "name": "Matic",
+      "symbol": "MATIC",
+      "decimals": 18,
+      "coingeckoId": "polygon-ecosystem-token",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x455e53CBB86018Ac2B8092FdCd39d8444aFFC3F6"
+        },
+        {
+          "chainId": 80002,
+          "address": "0x360ad4f9a9A8EFe9A8DCB5f461c4Cc1047E1Dcf9"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0x3fd0A53F4Bf853985a95F4Eb3F9C9FDE1F8e2b53"
+        }
+      ]
+    },
+    {
+      "name": "Monad",
+      "symbol": "MON",
+      "decimals": 18,
+      "coingeckoId": "monad",
+      "addresses": [
+        {
+          "chainId": 143,
+          "address": "0x3bd359C1119dA7Da1D913D1C4D2B7c461115433A"
+        },
+        {
+          "chainId": 10143,
+          "address": "0x760AfE86e5de5fa0Ee542fc7B7B713e1c5425701"
+        }
+      ]
+    },
+    {
+      "name": "Optimism",
+      "symbol": "OP",
+      "decimals": 18,
+      "coingeckoId": "optimism",
+      "addresses": [
+        {
+          "chainId": 10,
+          "address": "0x4200000000000000000000000000000000000042"
+        }
+      ]
+    },
+    {
+      "name": "Polygon Ecosystem Token",
+      "symbol": "POL",
+      "decimals": 18,
+      "coingeckoId": "polygon-ecosystem-token",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x455e53CBB86018Ac2B8092FdCd39d8444aFFC3F6"
+        },
+        {
+          "chainId": 80002,
+          "address": "0x360ad4f9a9A8EFe9A8DCB5f461c4Cc1047E1Dcf9"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0x3fd0A53F4Bf853985a95F4Eb3F9C9FDE1F8e2b53"
+        }
+      ]
+    },
+    {
+      "name": "PoolTogether",
+      "symbol": "POOL",
+      "decimals": 18,
+      "coingeckoId": "pooltogether",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x0cEC1A9154Ff802e7934Fc916Ed7Ca50bDE6844e"
+        },
+        {
+          "chainId": 10,
+          "address": "0x395Ae52bB17aef68C2888d941736A71dC6d4e125"
+        },
+        {
+          "chainId": 137,
+          "address": "0x25788a1a171ec66Da6502f9975a15B609fF54CF6"
+        },
+        {
+          "chainId": 480,
+          "address": "0x7077C71B4AF70737a08287E279B717Dcf64fdC57"
+        },
+        {
+          "chainId": 8453,
+          "address": "0xd652C5425aea2Afd5fb142e120FeCf79e18fafc3"
+        },
+        {
+          "chainId": 42161,
+          "address": "0xCF934E2402A5e072928a39a956964eb8F2B5B79C"
+        },
+        {
+          "chainId": 534352,
+          "address": "0xF9Af83FC41e0cc2af2fba93644D542Df6eA0F2b7"
+        }
+      ]
+    },
+    {
+      "name": "pathUSD",
+      "symbol": "pathUSD",
+      "decimals": 6,
+      "coingeckoId": "pathusd",
+      "addresses": [
+        {
+          "chainId": 4217,
+          "address": "0x20C0000000000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "name": "Synthetix",
+      "symbol": "SNX",
+      "decimals": 18,
+      "coingeckoId": "havven",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xC011a73ee8576Fb46F5E1c5751cA3B9Fe0af2a6F"
+        },
+        {
+          "chainId": 10,
+          "address": "0x8700dAec35aF8Ff88c16BdF0418774CB3D7599B4"
+        }
+      ]
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "decimals": 9,
+      "coingeckoId": "solana",
+      "addresses": [
+        {
+          "chainId": 34268394551451,
+          "address": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "chainId": 133268194659241,
+          "address": "So11111111111111111111111111111111111111112"
+        }
+      ]
+    },
+    {
+      "name": "UMA Voting Token",
+      "symbol": "UMA",
+      "decimals": 18,
+      "coingeckoId": "uma",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x04Fa0d235C4abf4BcF4787aF4CF447DE572eF828"
+        },
+        {
+          "chainId": 10,
+          "address": "0xE7798f023fC62146e8Aa1b36Da45fb70855a77Ea"
+        },
+        {
+          "chainId": 137,
+          "address": "0x3066818837c5e6eD6601bd5a91B0762877A6B731"
+        },
+        {
+          "chainId": 288,
+          "address": "0x780f33Ad21314d9A1Ffb6867Fe53d48a76Ec0D16"
+        },
+        {
+          "chainId": 42161,
+          "address": "0xd693Ec944A85eeca4247eC1c3b130DCa9B0C3b22"
+        }
+      ]
+    },
+    {
+      "name": "USDB",
+      "symbol": "USDB",
+      "decimals": 18,
+      "coingeckoId": "usdb",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x6B175474E89094C44Da98b954EedeAC495271d0F"
+        },
+        {
+          "chainId": 81457,
+          "address": "0x4300000000000000000000000000000000000003"
+        }
+      ]
+    },
+    {
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "decimals": 6,
+      "coingeckoId": "usd-coin",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+        },
+        {
+          "chainId": 10,
+          "address": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85"
+        },
+        {
+          "chainId": 130,
+          "address": "0x078D782b760474a361dDA0AF3839290b0EF57AD6"
+        },
+        {
+          "chainId": 137,
+          "address": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359"
+        },
+        {
+          "chainId": 143,
+          "address": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603"
+        },
+        {
+          "chainId": 232,
+          "address": "0x88F08E304EC4f90D644Cec3Fb69b8aD414acf884"
+        },
+        {
+          "chainId": 480,
+          "address": "0x79A02482A880bCE3F13e09Da970dC34db4CD24d1"
+        },
+        {
+          "chainId": 998,
+          "address": "0x2B3370eE501B4a559b57D449569354196457D8Ab"
+        },
+        {
+          "chainId": 999,
+          "address": "0xb88339CB7199b77E23DB6E890353E22632Ba630f"
+        },
+        {
+          "chainId": 1301,
+          "address": "0x31d0220469e10c4E71834a79b1f276d740d3768F"
+        },
+        {
+          "chainId": 8453,
+          "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+        },
+        {
+          "chainId": 10143,
+          "address": "0xf817257fed379853cDe0fa4F97AB987181B1E5Ea"
+        },
+        {
+          "chainId": 42161,
+          "address": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831"
+        },
+        {
+          "chainId": 57073,
+          "address": "0x2D270e6886d130D724215A266106e6832161EAEd"
+        },
+        {
+          "chainId": 59144,
+          "address": "0x176211869cA2b568f2A7D4EE941E073a821EE1ff"
+        },
+        {
+          "chainId": 80002,
+          "address": "0x41E94Eb019C0762f9Bfcf9Fb1E58725BfB0e7582"
+        },
+        {
+          "chainId": 84532,
+          "address": "0x036CbD53842c5426634e7929541eC2318f3dCF7e"
+        },
+        {
+          "chainId": 421614,
+          "address": "0x75faf114eafb1BDbe2F0316DF893fd58CE46AA4d"
+        },
+        {
+          "chainId": 534352,
+          "address": "0x06eFdBFf2a14a7c8E15944D1F4A48F9F95F663A4"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238"
+        },
+        {
+          "chainId": 11155420,
+          "address": "0x5fd84259d66Cd46123540766Be93DFE6D43130D7"
+        },
+        {
+          "chainId": 34268394551451,
+          "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        {
+          "chainId": 133268194659241,
+          "address": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU"
+        }
+      ]
+    },
+    {
+      "name": "USD Coin (bridged)",
+      "symbol": "USDC.e",
+      "decimals": 6,
+      "coingeckoId": "usd-coin-ethereum-bridged",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+        },
+        {
+          "chainId": 10,
+          "address": "0x7F5c764cBc14f9669B88837ca1490cCa17c31607"
+        },
+        {
+          "chainId": 137,
+          "address": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174"
+        },
+        {
+          "chainId": 288,
+          "address": "0x66a2A913e447d6b4BF33EFbec43aAeF87890FBbc"
+        },
+        {
+          "chainId": 324,
+          "address": "0x3355df6D4c9C3035724Fd0e3914dE96A5a83aaf4"
+        },
+        {
+          "chainId": 1135,
+          "address": "0xF242275d3a6527d877f2c927a82D9b057609cc71"
+        },
+        {
+          "chainId": 1868,
+          "address": "0xbA9986D2381edf1DA03B0B9c1f8b00dc4AacC369"
+        },
+        {
+          "chainId": 4217,
+          "address": "0x20C000000000000000000000b9537d11c60E8b50"
+        },
+        {
+          "chainId": 34443,
+          "address": "0xd988097fb8612cc24eeC14542bC03424c656005f"
+        },
+        {
+          "chainId": 41455,
+          "address": "0x18d25B4e18165c97e1285212e5d1f80eDD6d3Aa7"
+        },
+        {
+          "chainId": 42161,
+          "address": "0xFF970A61A04b1cA14834A43f5dE4533eBDDB5CC8"
+        },
+        {
+          "chainId": 11155420,
+          "address": "0x9552a0a6624A23B848060AE5901659CDDa1f83f8"
+        }
+      ]
+    },
+    {
+      "name": "USD Coin (bridged)",
+      "symbol": "USDbC",
+      "decimals": 6,
+      "coingeckoId": "bridged-usd-coin-base",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+        },
+        {
+          "chainId": 8453,
+          "address": "0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA"
+        },
+        {
+          "chainId": 84532,
+          "address": "0xE634Ec56B73779eCFfa78109a653FA0aE33D243f"
+        }
+      ]
+    },
+    {
+      "name": "USD Coin (bridged)",
+      "symbol": "USDzC",
+      "decimals": 6,
+      "coingeckoId": "usd-coin-ethereum-bridged",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+        },
+        {
+          "chainId": 7777777,
+          "address": "0xCccCCccc7021b32EBb4e8C08314bD62F7c653EC4"
+        }
+      ]
+    },
+    {
+      "name": "USD Coin",
+      "symbol": "USDC-BNB",
+      "decimals": 18,
+      "coingeckoId": "usd-coin",
+      "l1TokenDecimals": 6,
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+        },
+        {
+          "chainId": 56,
+          "address": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d"
+        }
+      ]
+    },
+    {
+      "name": "Hyperliquid USD",
+      "symbol": "USDH",
+      "decimals": 6,
+      "coingeckoId": "usdh-2",
+      "addresses": [
+        {
+          "chainId": 998,
+          "address": "0x111111a1a0667d36bD57c0A9f569b98057111111"
+        },
+        {
+          "chainId": 999,
+          "address": "0x111111a1a0667d36bD57c0A9f569b98057111111"
+        }
+      ]
+    },
+    {
+      "name": "Hyperliquid USD",
+      "symbol": "USDH-SPOT",
+      "decimals": 8,
+      "coingeckoId": "usdh-2",
+      "addresses": [
+        {
+          "chainId": 1337,
+          "address": "0x2000000000000000000000000000000000000168"
+        }
+      ]
+    },
+    {
+      "name": "MegaUSD",
+      "symbol": "USDM",
+      "decimals": 18,
+      "coingeckoId": "megausd",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xEc2AF1C8B110a61fD9C3Fa6a554a031Ca9943926"
+        },
+        {
+          "chainId": 4326,
+          "address": "0xFAfDdbb3FC7688494971a79cc65DCa3EF82079E7"
+        }
+      ]
+    },
+    {
+      "name": "Tether USD",
+      "symbol": "USDT",
+      "decimals": 6,
+      "coingeckoId": "tether",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+        },
+        {
+          "chainId": 10,
+          "address": "0x94b008aA00579c1307B0EF2c499aD98a8ce58e58"
+        },
+        {
+          "chainId": 130,
+          "address": "0x9151434b16b9763660705744891fA906F660EcC5"
+        },
+        {
+          "chainId": 137,
+          "address": "0xc2132D05D31c914a87C6611C10748AEb04B58e8F"
+        },
+        {
+          "chainId": 143,
+          "address": "0xe7cd86e13AC4309349F30B3435a9d337750fC82D"
+        },
+        {
+          "chainId": 288,
+          "address": "0x5DE1677344D3Cb0D7D465c10b72A8f60699C062d"
+        },
+        {
+          "chainId": 324,
+          "address": "0x493257fD37EDB34451f62EDf8D2a0C418852bA4C"
+        },
+        {
+          "chainId": 999,
+          "address": "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb"
+        },
+        {
+          "chainId": 1135,
+          "address": "0x05D032ac25d322df992303dCa074EE7392C117b9"
+        },
+        {
+          "chainId": 4326,
+          "address": "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb"
+        },
+        {
+          "chainId": 8453,
+          "address": "0xfde4C96c8593536E31F229EA8f37b2ADa2699bb2"
+        },
+        {
+          "chainId": 9745,
+          "address": "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb"
+        },
+        {
+          "chainId": 9746,
+          "address": "0x12adA0e58293017eA3e5e6c1C0976F0f162A411b"
+        },
+        {
+          "chainId": 10143,
+          "address": "0x88b8E2161DEDC77EF4ab7585569D2415a1C1055D"
+        },
+        {
+          "chainId": 34443,
+          "address": "0xf0F161fDA2712DB8b566946122a5af183995e2eD"
+        },
+        {
+          "chainId": 41455,
+          "address": "0xD648529D4803d3467bA8850577BEd4e4b8Ae583C"
+        },
+        {
+          "chainId": 42161,
+          "address": "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9"
+        },
+        {
+          "chainId": 57073,
+          "address": "0x0200C29006150606B650577BBE7B6248F58470c1"
+        },
+        {
+          "chainId": 59144,
+          "address": "0xA219439258ca9da29E9Cc4cE5596924745e12B93"
+        },
+        {
+          "chainId": 534352,
+          "address": "0xf55BEC9cafDbE8730f096Aa55dad6D22d44099Df"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0x7169D38820dfd117C3FA1f22a697dBA58d90BA06"
+        }
+      ]
+    },
+    {
+      "name": "Tether USD",
+      "symbol": "USDT-BNB",
+      "decimals": 18,
+      "coingeckoId": "tether",
+      "l1TokenDecimals": 6,
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+        },
+        {
+          "chainId": 56,
+          "address": "0x55d398326f99059fF775485246999027B3197955"
+        }
+      ]
+    },
+    {
+      "name": "Tether USD",
+      "symbol": "USDT-SPOT",
+      "decimals": 8,
+      "coingeckoId": "tether",
+      "l1TokenDecimals": 6,
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+        },
+        {
+          "chainId": 1337,
+          "address": "0x200000000000000000000000000000000000010C"
+        }
+      ]
+    },
+    {
+      "name": "Velora",
+      "symbol": "VLR",
+      "decimals": 18,
+      "coingeckoId": "velora",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x4e107a0000DB66f0E9Fd2039288Bf811dD1f9c74"
+        },
+        {
+          "chainId": 10,
+          "address": "0x4e107a0000DB66f0E9Fd2039288Bf811dD1f9c74"
+        },
+        {
+          "chainId": 8453,
+          "address": "0x4e107a0000DB66f0E9Fd2039288Bf811dD1f9c74"
+        }
+      ]
+    },
+    {
+      "name": "Plasma",
+      "symbol": "XPL",
+      "decimals": 18,
+      "coingeckoId": "plasma",
+      "addresses": [
+        {
+          "chainId": 9745,
+          "address": "0x6100E367285b01F48D07953803A2d8dCA5D19873"
+        },
+        {
+          "chainId": 9746,
+          "address": "0x6100E367285b01F48D07953803A2d8dCA5D19873"
+        }
+      ]
+    },
+    {
+      "name": "Wrapped AZERO",
+      "symbol": "WAZERO",
+      "decimals": 18,
+      "coingeckoId": "aleph-zero",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xdD0ae774F7E300CdAA4EA371cD55169665Ee6AFe"
+        },
+        {
+          "chainId": 41455,
+          "address": "0xb7Da55D7040ef9C887e20374D76A88F93A59119E"
+        }
+      ]
+    },
+    {
+      "name": "Wrapped BNB",
+      "symbol": "WBNB",
+      "decimals": 18,
+      "coingeckoId": "wbnb",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xB8c77482e45F1F44dE1745F52C74426C631bDD52"
+        },
+        {
+          "chainId": 56,
+          "address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c"
+        }
+      ]
+    },
+    {
+      "name": "Wrapped Bitcoin",
+      "symbol": "WBTC",
+      "decimals": 8,
+      "coingeckoId": "wrapped-bitcoin",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599"
+        },
+        {
+          "chainId": 10,
+          "address": "0x68f180fcCe6836688e9084f035309E29Bf0A2095"
+        },
+        {
+          "chainId": 56,
+          "address": "0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c"
+        },
+        {
+          "chainId": 130,
+          "address": "0x0555E30da8f98308EdB960aa94C0Db47230d2B9c"
+        },
+        {
+          "chainId": 137,
+          "address": "0x1BFD67037B42Cf73acF2047067bd4F2C47D9BfD6"
+        },
+        {
+          "chainId": 143,
+          "address": "0x0555E30da8f98308EdB960aa94C0Db47230d2B9c"
+        },
+        {
+          "chainId": 288,
+          "address": "0xdc0486f8bf31DF57a952bcd3c1d3e166e3d9eC8b"
+        },
+        {
+          "chainId": 324,
+          "address": "0xBBeB516fb02a01611cBBE0453Fe3c580D7281011"
+        },
+        {
+          "chainId": 480,
+          "address": "0x03C7054BCB39f7b2e5B2c7AcB37583e32D70Cfa3"
+        },
+        {
+          "chainId": 1135,
+          "address": "0x03C7054BCB39f7b2e5B2c7AcB37583e32D70Cfa3"
+        },
+        {
+          "chainId": 10143,
+          "address": "0xcf5a6076cfa32686c0Df13aBaDa2b40dec133F1d"
+        },
+        {
+          "chainId": 34443,
+          "address": "0xcDd475325D6F564d27247D1DddBb0DAc6fA0a5CF"
+        },
+        {
+          "chainId": 42161,
+          "address": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f"
+        },
+        {
+          "chainId": 59144,
+          "address": "0x3aAB2285ddcDdaD8edf438C1bAB47e1a9D05a9b4"
+        },
+        {
+          "chainId": 81457,
+          "address": "0xF7bc58b8D8f97ADC129cfC4c9f45Ce3C0E1D2692"
+        },
+        {
+          "chainId": 534352,
+          "address": "0x3C1BCa5a656e69edCD0D4E36BEbb3FcDAcA60Cf1"
+        },
+        {
+          "chainId": 808813,
+          "address": "0xAdCE1AB74C8e64c155953A8BdE37cBB06Cf7086D"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0x9D15Db83680572C9a48826d51b733ea3B0957De3"
+        }
+      ]
+    },
+    {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "decimals": 18,
+      "coingeckoId": "weth",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+        },
+        {
+          "chainId": 10,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 56,
+          "address": "0x2170Ed0880ac9A755fd29B2688956BD959F933F8"
+        },
+        {
+          "chainId": 130,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 137,
+          "address": "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619"
+        },
+        {
+          "chainId": 232,
+          "address": "0xE5ecd226b3032910CEaa43ba92EE8232f8237553"
+        },
+        {
+          "chainId": 288,
+          "address": "0xDeadDeAddeAddEAddeadDEaDDEAdDeaDDeAD0000"
+        },
+        {
+          "chainId": 300,
+          "address": "0x2D6Db36B3117802E996f13073A08A685D3FeF7eD"
+        },
+        {
+          "chainId": 324,
+          "address": "0x5AEa5775959fBC2557Cc8789bC1bf90A239D9a91"
+        },
+        {
+          "chainId": 480,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 690,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 919,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 1135,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 1301,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 1868,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 4202,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 4326,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 8453,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 9745,
+          "address": "0x9895D81bB462A195b4922ED7De0e3ACD007c32CB"
+        },
+        {
+          "chainId": 34443,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 37111,
+          "address": "0xaA91D645D7a6C1aeaa5988e0547267B77d33fe16"
+        },
+        {
+          "chainId": 41455,
+          "address": "0xB3f0eE446723f4258862D949B4c9688e7e7d35d3"
+        },
+        {
+          "chainId": 42161,
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1"
+        },
+        {
+          "chainId": 57073,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 59144,
+          "address": "0xe5D7C2a44FfDDf6b295A15c148167daaAf5Cf34f"
+        },
+        {
+          "chainId": 80002,
+          "address": "0x52eF3d68BaB452a294342DC3e5f464d7f610f72E"
+        },
+        {
+          "chainId": 81457,
+          "address": "0x4300000000000000000000000000000000000004"
+        },
+        {
+          "chainId": 84532,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 421614,
+          "address": "0x980B62Da83eFf3D4576C647993b0c1D7faf17c73"
+        },
+        {
+          "chainId": 534351,
+          "address": "0x5300000000000000000000000000000000000004"
+        },
+        {
+          "chainId": 534352,
+          "address": "0x5300000000000000000000000000000000000004"
+        },
+        {
+          "chainId": 763373,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 808813,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 7777777,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0xfFf9976782d46CC05630D1f6eBAb18b2324d6B14"
+        },
+        {
+          "chainId": 11155420,
+          "address": "0x4200000000000000000000000000000000000006"
+        },
+        {
+          "chainId": 168587773,
+          "address": "0x4200000000000000000000000000000000000023"
+        }
+      ]
+    },
+    {
+      "name": "Wrapped GHO Token",
+      "symbol": "WGHO",
+      "decimals": 18,
+      "coingeckoId": "gho",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x1ff1dC3cB9eeDbC6Eb2d99C03b30A05cA625fB5a"
+        },
+        {
+          "chainId": 232,
+          "address": "0x6bDc36E20D267Ff0dd6097799f82e78907105e2F"
+        }
+      ]
+    },
+    {
+      "name": "Wrapped Grass",
+      "symbol": "WGRASS",
+      "decimals": 18,
+      "coingeckoId": "gho",
+      "addresses": [
+        {
+          "chainId": 37111,
+          "address": "0xeee5a340Cdc9c179Db25dea45AcfD5FE8d4d3eB8"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0x2Be68B15c693D3b5747F9F0D49D30A2E81BAA2Df"
+        }
+      ]
+    },
+    {
+      "name": "Worldcoin",
+      "symbol": "WLD",
+      "decimals": 18,
+      "coingeckoId": "worldcoin-wld",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x163f8C2467924be0ae7B5347228CABF260318753"
+        },
+        {
+          "chainId": 10,
+          "address": "0xdC6fF44d5d932Cbd77B52E5612Ba0529DC6226F1"
+        },
+        {
+          "chainId": 480,
+          "address": "0x2cFc85d8E48F8EAB294be644d9E25C3030863003"
+        }
+      ]
+    },
+    {
+      "name": "Matic",
+      "symbol": "WMATIC",
+      "decimals": 18,
+      "coingeckoId": "wmatic",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x455e53CBB86018Ac2B8092FdCd39d8444aFFC3F6"
+        },
+        {
+          "chainId": 137,
+          "address": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270"
+        },
+        {
+          "chainId": 80002,
+          "address": "0x360ad4f9a9A8EFe9A8DCB5f461c4Cc1047E1Dcf9"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0x3fd0A53F4Bf853985a95F4Eb3F9C9FDE1F8e2b53"
+        }
+      ]
+    },
+    {
+      "name": "Wrapped Monad",
+      "symbol": "WMON",
+      "decimals": 18,
+      "coingeckoId": "monad",
+      "addresses": [
+        {
+          "chainId": 143,
+          "address": "0x3bd359C1119dA7Da1D913D1C4D2B7c461115433A"
+        },
+        {
+          "chainId": 10143,
+          "address": "0x760AfE86e5de5fa0Ee542fc7B7B713e1c5425701"
+        }
+      ]
+    },
+    {
+      "name": "Wrapped Polygon Ecosystem Token",
+      "symbol": "WPOL",
+      "decimals": 18,
+      "coingeckoId": "wmatic",
+      "addresses": [
+        {
+          "chainId": 1,
+          "address": "0x455e53CBB86018Ac2B8092FdCd39d8444aFFC3F6"
+        },
+        {
+          "chainId": 137,
+          "address": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270"
+        },
+        {
+          "chainId": 80002,
+          "address": "0x360ad4f9a9A8EFe9A8DCB5f461c4Cc1047E1Dcf9"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0x3fd0A53F4Bf853985a95F4Eb3F9C9FDE1F8e2b53"
+        }
+      ]
+    },
+    {
+      "name": "Wrapped SOL",
+      "symbol": "WSOL",
+      "decimals": 9,
+      "coingeckoId": "wrapped-solana",
+      "addresses": [
+        {
+          "chainId": 34268394551451,
+          "address": "So11111111111111111111111111111111111111112"
+        },
+        {
+          "chainId": 133268194659241,
+          "address": "So11111111111111111111111111111111111111112"
+        }
+      ]
+    },
+    {
+      "name": "Wrapped Plasma",
+      "symbol": "WXPL",
+      "decimals": 18,
+      "coingeckoId": "plasma",
+      "addresses": [
+        {
+          "chainId": 9745,
+          "address": "0x6100E367285b01F48D07953803A2d8dCA5D19873"
+        },
+        {
+          "chainId": 9746,
+          "address": "0x6100E367285b01F48D07953803A2d8dCA5D19873"
+        }
+      ]
+    },
+    {
+      "name": "XYZ Token",
+      "symbol": "XYZ",
+      "decimals": 18,
+      "coingeckoId": "xyz",
+      "addresses": [
+        {
+          "chainId": 84532,
+          "address": "0x180D555759e4d1d5Cf70C3BaBbAE4B8F410BDAD9"
+        },
+        {
+          "chainId": 11155111,
+          "address": "0x180D555759e4d1d5Cf70C3BaBbAE4B8F410BDAD9"
+        },
+        {
+          "chainId": 11155420,
+          "address": "0x180D555759e4d1d5Cf70C3BaBbAE4B8F410BDAD9"
+        }
+      ]
+    }
+  ],
+  "tokenEquivalences": [
+    {
+      "symbol": "pathUSD",
+      "targetSymbol": "USDC"
+    },
+    {
+      "symbol": "USDH",
+      "targetSymbol": "USDC"
+    },
+    {
+      "symbol": "USDC.e",
+      "targetSymbol": "USDC"
+    },
+    {
+      "symbol": "USDbC",
+      "targetSymbol": "USDC"
+    },
+    {
+      "symbol": "USDzC",
+      "targetSymbol": "USDC"
+    },
+    {
+      "symbol": "USDB",
+      "targetSymbol": "DAI"
+    },
+    {
+      "symbol": "USDC-BNB",
+      "targetSymbol": "USDC"
+    },
+    {
+      "symbol": "USDT-BNB",
+      "targetSymbol": "USDT"
+    },
+    {
+      "symbol": "USDT-SPOT",
+      "targetSymbol": "USDT"
+    },
+    {
+      "symbol": "LGHO",
+      "targetSymbol": "WGHO"
+    },
+    {
+      "symbol": "ETH",
+      "targetSymbol": "WETH"
+    },
+    {
+      "symbol": "BNB",
+      "targetSymbol": "WBNB"
+    },
+    {
+      "symbol": "HYPE",
+      "targetSymbol": "WHYPE"
+    },
+    {
+      "symbol": "XPL",
+      "targetSymbol": "WXPL"
+    }
+  ]
+}
