@@ -230,16 +230,6 @@ export const PRODUCTION_NETWORKS: { [chainId: number]: PublicNetwork } = {
     oftEid: PRODUCTION_OFT_EIDs.INK,
     hypDomainId: MAINNET_CHAIN_IDs.INK,
   },
-  [CHAIN_IDs.TATARA]: {
-    name: "Tatara",
-    family: NONE,
-    nativeToken: "ETH",
-    publicRPC: "",
-    blockExplorer: "",
-    cctpDomain: CCTP_NO_DOMAIN,
-    oftEid: OFT_NO_EID,
-    hypDomainId: HYPERLANE_NO_DOMAIN_ID,
-  },
   [CHAIN_IDs.LENS]: {
     name: "Lens",
     family: ZK_STACK,
@@ -602,6 +592,17 @@ export const TEST_NETWORKS: { [chainId: number]: PublicNetwork } = {
     cctpDomain: 10,
     oftEid: TESTNET_OFT_EIDs.UNICHAIN_SEPOLIA,
     hypDomainId: TESTNET_CHAIN_IDs.UNICHAIN_SEPOLIA,
+  },
+  [CHAIN_IDs.TATARA]: {
+    name: "Tatara",
+    family: NONE,
+    nativeToken: "ETH",
+    // TODO: populate publicRPC and blockExplorer when official Katana testnet endpoints are confirmed
+    publicRPC: "",
+    blockExplorer: "",
+    cctpDomain: CCTP_NO_DOMAIN,
+    oftEid: OFT_NO_EID,
+    hypDomainId: HYPERLANE_NO_DOMAIN_ID,
   },
   [CHAIN_IDs.ZK_SYNC_SEPOLIA]: {
     name: "zkSync Sepolia",
