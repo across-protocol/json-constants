@@ -70,8 +70,8 @@ jobs:
       # This will publish a version of a package.
       - name: Publish version
         if: steps.release.outputs.tag == ''
-        run: npm publish
+        run: npm publish --provenance
 
       - name: Publish tagged version
         if: steps.release.outputs.tag != ''
-        run: npm publish --tag ${{ steps.release.outputs.tag }}
+        run: npm publish --provenance --tag ${{ steps.release.outputs.tag }}
