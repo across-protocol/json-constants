@@ -70,6 +70,7 @@ jobs:
       # This will publish a version of a package.
       - name: Publish version
         if: steps.release.outputs.tag == ''
+        # --provenance enables npm sigstore-backed provenance via Trusted Publishing
         run: npm publish --provenance
 
       - name: Publish tagged version
